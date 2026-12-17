@@ -110,7 +110,7 @@ static int nidec_car_remote_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     }
 
     char id_str[7];
-    snprintf(id_str, sizeof(id_str), "%06X", id);
+    snprintf(id_str, sizeof(id_str), "%06lX", id);
 
     // only security_bits of this are an actual observation, the rest is
     // bitbuffer_extract_bytes() zero-padding past the end of a short capture
