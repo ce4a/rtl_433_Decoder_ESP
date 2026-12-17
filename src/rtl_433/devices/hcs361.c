@@ -136,9 +136,9 @@ static int hcs361_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     }
 
     char encrypted_str[9];
-    snprintf(encrypted_str, sizeof(encrypted_str), "%08X", encrypted);
+    snprintf(encrypted_str, sizeof(encrypted_str), "%08lX", encrypted);
     char serial_str[9];
-    snprintf(serial_str, sizeof(serial_str), "%08X", serial);
+    snprintf(serial_str, sizeof(serial_str), "%08lX", serial);
 
     /* clang-format off */
     data_t *data = data_make(

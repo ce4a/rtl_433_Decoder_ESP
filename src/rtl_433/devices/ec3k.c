@@ -232,7 +232,7 @@ static int ec3k_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     uint32_t time_on         = (uint32_t)time_on_low | ((uint32_t)time_on_high << 16);
 
     if (pad_1 != 0 || pad_2 != 0 || pad_3 != 0 || pad_4 != 0) {
-        decoder_logf(decoder, 1, __func__, "Warning: padding bits are not zero, pad_1=%u pad_2=%u pad_3=%u pad_4=%u", pad_1, pad_2, pad_3, pad_4);
+        decoder_logf(decoder, 1, __func__, "Warning: padding bits are not zero, pad_1=%u pad_2=%lu pad_3=%lu pad_4=%u", pad_1, pad_2, pad_3, pad_4);
         return DECODE_FAIL_SANITY;
     }
 

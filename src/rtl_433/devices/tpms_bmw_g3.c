@@ -108,7 +108,7 @@ static int tpms_bmwg3_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     uint32_t id             = ((uint32_t)b[0] << 24) | (b[1] << 16) | (b[2] << 8) | (b[3]);
 
     char id_str[23];
-    snprintf(id_str, sizeof(id_str), "%u", id);
+    snprintf(id_str, sizeof(id_str), "%lu", id);
 
     char msg_str[23];
     if (is_gen2) {

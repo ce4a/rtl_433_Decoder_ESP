@@ -97,7 +97,7 @@ static int tmps_gear_hive_decode(r_device *decoder, bitbuffer_t *bitbuffer, unsi
     // int unknown = p[8];
 
     char id_str[7];
-    snprintf(id_str, sizeof(id_str), "%06x", id);
+    snprintf(id_str, sizeof(id_str), "%06lx", id);
 
     /* clang-format off */
     data_t *data_output = data_make(

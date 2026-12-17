@@ -159,7 +159,7 @@ static int elero_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     }
 
     char id_str[7];
-    snprintf(id_str, sizeof (id_str), "%06X", src);
+    snprintf(id_str, sizeof (id_str), "%06lX", src);
 
     /* clang-format off */
     data_t *data = data_make(

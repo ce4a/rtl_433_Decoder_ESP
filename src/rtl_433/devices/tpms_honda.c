@@ -87,7 +87,7 @@ static int tpms_honda_callback(r_device *decoder, bitbuffer_t *bitbuffer)
     }
 
     char id_str[9];
-    snprintf(id_str, sizeof(id_str), "%08x", id);
+    snprintf(id_str, sizeof(id_str), "%08lx", id);
 
     /* clang-format off */
     data_t *data = data_make(

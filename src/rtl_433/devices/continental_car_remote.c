@@ -88,7 +88,7 @@ static int continental_car_remote_decode(r_device *decoder, bitbuffer_t *bitbuff
     snprintf(id_str, sizeof(id_str), "%08X", id);
 
     char encrypted_str[9];
-    snprintf(encrypted_str, sizeof(encrypted_str), "%08X", encrypted);
+    snprintf(encrypted_str, sizeof(encrypted_str), "%08lX", encrypted);
 
     char const *button_str;
     /* clang-format off */

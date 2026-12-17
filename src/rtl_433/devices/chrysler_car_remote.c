@@ -92,7 +92,7 @@ static int chrysler_car_remote_decode(r_device *decoder, bitbuffer_t *bitbuffer)
         // parse id
         uint32_t id = (uint32_t)bytes[0] << 24 | (uint32_t)bytes[1] << 16 | (uint32_t)bytes[2] << 8 | bytes[3];
         char id_str[9];
-        snprintf(id_str, sizeof(id_str), "%08X", id);
+        snprintf(id_str, sizeof(id_str), "%08lX", id);
 
         // parse button
         int button      = bytes[4] >> 4;

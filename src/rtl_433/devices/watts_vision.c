@@ -223,8 +223,8 @@ static int watts_vision_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     // addresses with the high bit set (e.g. 0xd0374654) as negative.
     char id_str[9];
     char dest_str[9];
-    snprintf(id_str, sizeof(id_str), "%08x", id);
-    snprintf(dest_str, sizeof(dest_str), "%08x", dest);
+    snprintf(id_str, sizeof(id_str), "%08lx", id);
+    snprintf(dest_str, sizeof(dest_str), "%08lx", dest);
 
     char const *msg_type = (length == WATTS_VISION_TYPE_SHORT) ? "command" : "status";
 

@@ -168,8 +168,8 @@ static int elster_power_meter_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     // negative JSON int for addresses with the high bit set.
     char src_str[11];
     char dst_str[11];
-    snprintf(src_str, sizeof(src_str), "%u", src);
-    snprintf(dst_str, sizeof(dst_str), "%u", dst);
+    snprintf(src_str, sizeof(src_str), "%lu", src);
+    snprintf(dst_str, sizeof(dst_str), "%lu", dst);
 
     // "Beacon" template, see file doc comment.
     int is_beacon = (len == 40 && flags == 0x08 && dst == 0);
@@ -331,8 +331,8 @@ static int elster_power_meter2_decode(r_device *decoder, bitbuffer_t *bitbuffer)
 
     char src_str[11];
     char dst_str[11];
-    snprintf(src_str, sizeof(src_str), "%u", src);
-    snprintf(dst_str, sizeof(dst_str), "%u", dst);
+    snprintf(src_str, sizeof(src_str), "%lu", src);
+    snprintf(dst_str, sizeof(dst_str), "%lu", dst);
 
     int is_mesh = (src & 0x80000000) != 0;
     int msg     = -1;

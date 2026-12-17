@@ -74,7 +74,7 @@ static int six_sc_two_car_remote_decode(r_device *decoder, bitbuffer_t *bitbuffe
     int sequence       = (reverse8(b[8]) << 8) | reverse8(b[7]);
 
     char encrypted_str[9];
-    snprintf(encrypted_str, sizeof(encrypted_str), "%08X", encrypted);
+    snprintf(encrypted_str, sizeof(encrypted_str), "%08lX", encrypted);
 
     char const *button_str;
 

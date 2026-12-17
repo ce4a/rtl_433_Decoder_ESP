@@ -68,7 +68,7 @@ static int code_alarm_frdpc2000_car_remote_decode(r_device *decoder, bitbuffer_t
 
     uint32_t id = ((code[0] ^ code[1]) << 16) | ((code[1] ^ code[2]) << 8) | (code[2] ^ code[3]);
     char id_str[7];
-    snprintf(id_str, sizeof(id_str), "%06X", id);
+    snprintf(id_str, sizeof(id_str), "%06lX", id);
 
     // parse button
     int button          = bytes[0] >> 4;

@@ -81,10 +81,10 @@ static int gm_car_remote_decode(r_device *decoder, bitbuffer_t *bitbuffer)
     uint32_t encrypted = (uint32_t)bytes[10] << 16 | (uint32_t)bytes[11] << 8 | bytes[12];
 
     char id_str[12];
-    snprintf(id_str, sizeof(id_str), "%02X%08X", bytes[1], id);
+    snprintf(id_str, sizeof(id_str), "%02X%08lX", bytes[1], id);
 
     char encrypted_str[8];
-    snprintf(encrypted_str, sizeof(encrypted_str), "%06X", encrypted);
+    snprintf(encrypted_str, sizeof(encrypted_str), "%06lX", encrypted);
 
     char const *button_str;
 

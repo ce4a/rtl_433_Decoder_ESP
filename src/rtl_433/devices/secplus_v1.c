@@ -358,11 +358,11 @@ static int secplus_v1_callback(r_device *decoder, bitbuffer_t *bitbuffer)
 
     // preformat unsigned int
     char rolling_str[16];
-    snprintf(rolling_str, sizeof(rolling_str), "%u", rolling);
+    snprintf(rolling_str, sizeof(rolling_str), "%lu", rolling);
 
     // preformat unsigned int
     char fixed_str[16]; // should be 10 chars max
-    snprintf(fixed_str, sizeof(fixed_str), "%u", fixed);
+    snprintf(fixed_str, sizeof(fixed_str), "%lu", fixed);
 
     /* clang-format off */
     data_t *data = data_make(

@@ -66,7 +66,7 @@ static int alps_fwb1u545_car_remote_decode(r_device *decoder, bitbuffer_t *bitbu
     }
 
     char id_str[9];
-    snprintf(id_str, sizeof(id_str), "%08X", id);
+    snprintf(id_str, sizeof(id_str), "%08lX", id);
 
     int button   = bytes[5] >> 4;
     int sequence = (bytes[7] << 8) | bytes[8];
